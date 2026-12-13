@@ -358,6 +358,7 @@ The API implementing OBX provides a mechanism to generate the next move based on
 
 - Online Baghchal [www.baghchal.net](https://baghchal.net)
 - OBX Draft by Bhupal Sapkota [v1.0](https://bhupalsapkota.com/baghchal/baghchal-obx-notation.pdf)
+- Eklavya Baghchal Bot by Aaditya Sapkota [https://baghchal.aadityasapkota.com.np/](https://baghchal.aadityasapkota.com.np/)
 
 ---
 
