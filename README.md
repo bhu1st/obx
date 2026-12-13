@@ -363,7 +363,7 @@ The API implementing OBX provides a mechanism to generate the next move based on
 
 
 ## License
-The project is open-sourced under the MIT License.
+The project is open-sourced under the Apache 2.0 License.
 
 ---
 
